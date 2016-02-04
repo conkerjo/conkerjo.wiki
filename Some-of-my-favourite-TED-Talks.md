@@ -1,4 +1,3 @@
-## Some of my favourite TED talks
 
 [How to make stress your friend](https://www.ted.com/talks/kelly_mcgonigal_how_to_make_stress_your_friend)
 
