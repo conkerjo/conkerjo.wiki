@@ -5,6 +5,7 @@ How to make stress your friend
 
 
 The art of asking
+
 <https://www.ted.com/talks/amanda_palmer_the_art_of_asking>
 
 Why do we do what we do
